@@ -1,0 +1,13 @@
+{
+  "cuadro_k": 3,
+  "t": 0.5,
+  "rango_cuadro": [
+    780.0,
+    9132.5
+  ],
+  "rango_global_A_B": [
+    686.0,
+    11110.0
+  ],
+  "interpretacion": "La escala libre usa el rango completo de cada cuadro; comparar colores entre cuadros puede sugerir cambios de magnitud no comparables. Usar la escala fija para comparar tiempo."
+}

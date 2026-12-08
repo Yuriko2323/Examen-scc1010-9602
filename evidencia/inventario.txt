@@ -1,0 +1,48 @@
+INVENTARIO DE DATOS Y EVIDENCIA
+Proyecto: examen-scc1010-9602 · Tarjeta 3
+Variable principal: ventas_piezas_simuladas (piezas/mes)
+
+ARCHIVO: datos\dataset_becal.csv
+Tamaño: 70,013 bytes
+Dimensiones: 612 filas × 13 columnas
+Valores faltantes globales: 0 (0.0000% de celdas)
+Variables:
+  - anio: dimensión=612 valores; unidad=año; rango=mín=2,023.0000; máx=2,025.0000; únicos=3; faltantes=0 (0.000%).
+  - mes: dimensión=612 valores; unidad=mes (1–12); rango=mín=1.0000; máx=12.0000; únicos=12; faltantes=0 (0.000%).
+  - municipio: dimensión=612 valores; unidad=nombre de municipio; rango=categorías únicas=17; ejemplo=Becal; Calkiní; Campeche; Halachó; Hecelchakán; faltantes=0 (0.000%).
+  - lat: dimensión=612 valores; unidad=grados decimales; rango=mín=19.7450; máx=21.2830; únicos=17; faltantes=0 (0.000%).
+  - lon: dimensión=612 valores; unidad=grados decimales; rango=mín=-90.5240; máx=-88.1510; únicos=17; faltantes=0 (0.000%).
+  - artesanos: dimensión=612 valores; unidad=personas (base hipotética); rango=mín=15.0000; máx=420.0000; únicos=16; faltantes=0 (0.000%).
+  - produccion_piezas: dimensión=612 valores; unidad=piezas/mes (base hipotética); rango=mín=306.0000; máx=22,074.0000; únicos=570; faltantes=0 (0.000%).
+  - ventas_piezas: dimensión=612 valores; unidad=piezas/mes (base hipotética); rango=mín=339.0000; máx=21,808.0000; únicos=559; faltantes=0 (0.000%).
+  - precio_mxn: dimensión=612 valores; unidad=MXN/pieza (base hipotético); rango=mín=132.6700; máx=366.8500; únicos=601; faltantes=0 (0.000%).
+  - ingreso_miles_mxn: dimensión=612 valores; unidad=miles de MXN/mes (base hipotético); rango=mín=86.8000; máx=3,900.8000; únicos=598; faltantes=0 (0.000%).
+  - origen: dimensión=612 valores; unidad=etiqueta de procedencia; rango=valores=Nacional=REAL INEGI; municipal=HIPOTETICO; faltantes=0 (0.000%).
+  - inegi_produccion_nacional_piezas: dimensión=612 valores; unidad=piezas (etiquetado REAL INEGI en CSV base; referencia pendiente de completar); rango=mín=32,929.0000; máx=73,442.0000; únicos=36; faltantes=0 (0.000%).
+  - inegi_valor_produccion_nacional_miles_pesos: dimensión=612 valores; unidad=miles de MXN (etiquetado REAL INEGI en CSV base; referencia pendiente de completar); rango=mín=5,610.0000; máx=18,522.0000; únicos=36; faltantes=0 (0.000%).
+
+ARCHIVO: datos\dataset_becal_categorias_simulado.csv
+Tamaño: 39,604 bytes
+Dimensiones: 216 filas × 16 columnas
+Valores faltantes globales: 0 (0.0000% de celdas)
+Variables:
+  - anio: dimensión=216 valores; unidad=año; rango=mín=2,023.0000; máx=2,025.0000; únicos=3; faltantes=0 (0.000%).
+  - mes: dimensión=216 valores; unidad=mes (1–12); rango=mín=1.0000; máx=12.0000; únicos=12; faltantes=0 (0.000%).
+  - fecha: dimensión=216 valores; unidad=fecha (AAAA-MM-DD); rango=categorías únicas=36; ejemplo=2023-01-01; 2023-02-01; 2023-03-01; 2023-04-01; 2023-05-01; faltantes=0 (0.000%).
+  - municipio: dimensión=216 valores; unidad=nombre de municipio; rango=valores=Bécal; faltantes=0 (0.000%).
+  - categoria: dimensión=216 valores; unidad=categoría artesanal; rango=valores=Abanicos; Bolsas y carteras; Canastos y artículos del hogar; Figuras decorativas; Joyería y accesorios; Sombreros de jipi; faltantes=0 (0.000%).
+  - produccion_piezas_simulada: dimensión=216 valores; unidad=piezas/mes (SIMULADO); rango=mín=682.0000; máx=11,448.0000; únicos=203; faltantes=0 (0.000%).
+  - ventas_piezas_simuladas: dimensión=216 valores; unidad=piezas/mes (SIMULADO); rango=mín=686.0000; máx=11,110.0000; únicos=203; faltantes=0 (0.000%).
+  - precio_unitario_hipotetico_mxn: dimensión=216 valores; unidad=MXN/pieza (SIMULADO); rango=mín=72.1300; máx=269.8000; únicos=215; faltantes=0 (0.000%).
+  - ingreso_hipotetico_mxn: dimensión=216 valores; unidad=MXN/mes (SIMULADO); rango=mín=87,636.5000; máx=2,048,572.9000; únicos=216; faltantes=0 (0.000%).
+  - participacion_produccion_pct_simulada: dimensión=216 valores; unidad=% (SIMULADO); rango=mín=6.2767; máx=53.6292; únicos=216; faltantes=0 (0.000%).
+  - participacion_ventas_pct_simulada: dimensión=216 valores; unidad=% (SIMULADO); rango=mín=6.2250; máx=53.8986; únicos=216; faltantes=0 (0.000%).
+  - total_produccion_base_hipotetico: dimensión=216 valores; unidad=piezas/mes (HIPOTÉTICO); rango=mín=9,287.0000; máx=22,074.0000; únicos=36; faltantes=0 (0.000%).
+  - total_ventas_base_hipotetico: dimensión=216 valores; unidad=piezas/mes (HIPOTÉTICO); rango=mín=10,128.0000; máx=21,808.0000; únicos=36; faltantes=0 (0.000%).
+  - precio_referencia_sombrero_base_mxn: dimensión=216 valores; unidad=MXN/pieza (HIPOTÉTICO); rango=mín=172.0000; máx=204.1500; únicos=36; faltantes=0 (0.000%).
+  - origen_dato: dimensión=216 valores; unidad=etiqueta de procedencia; rango=valores=SIMULADO; distribuido desde totales municipales HIPOTETICOS; faltantes=0 (0.000%).
+  - semilla_simulacion: dimensión=216 valores; unidad=entero (semilla pseudoaleatoria); rango=mín=20,261,207.0000; máx=20,261,207.0000; únicos=1; faltantes=0 (0.000%).
+
+NOTA DE PROCEDENCIA:
+El CSV municipal base marca sus variables como HIPOTÉTICAS; el CSV derivado por categorías es SIMULADO.
+Las columnas nacionales se etiquetan como REAL INEGI en el archivo base, pero la referencia bibliográfica exacta debe completarse.

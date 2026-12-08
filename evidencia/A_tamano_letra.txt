@@ -1,0 +1,7 @@
+PARTE A · TAMAÑO DE LETRA
+f = 8.0 pt (letra más pequeña: marcas de eje, pie, barra)
+W = 85 mm / 25.4 = 3.3465 in
+A = 85 mm (ancho de impresión)
+f_final = 8.0 × 85 / (25.4 × 3.3465) = 8.00 pt  -> OK
+Medias por categoría (piezas/mes): Sombreros 7,931, Abanicos 2,035, Bolsas 1,821, Joyería 1,212, Canastos 1,223, Figuras 1,058
+Totales anuales: 2023 202,661 · 2024 183,296 · 2025 164,087

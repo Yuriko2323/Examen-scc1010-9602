@@ -1,0 +1,150 @@
+{
+  "dpi_minimo": 299.0,
+  "animaciones": [
+    {
+      "archivo": "D_tween.gif",
+      "cuadros": 7,
+      "ancho_px": 1280,
+      "alto_px": 720,
+      "duracion_real_s": 0.47
+    },
+    {
+      "archivo": "D_tween_libre.gif",
+      "cuadros": 7,
+      "ancho_px": 1280,
+      "alto_px": 720,
+      "duracion_real_s": 0.47
+    },
+    {
+      "archivo": "D_final.gif",
+      "cuadros": 67,
+      "ancho_px": 1280,
+      "alto_px": 720,
+      "duracion_real_s": 4.47
+    },
+    {
+      "archivo": "D_final.mp4",
+      "cuadros": 67,
+      "ancho_px": 1280,
+      "alto_px": 720,
+      "duracion_real_s": 4.46,
+      "fps": 15.0
+    }
+  ],
+  "ancho_requerido_A_mm": 85.0,
+  "figuras_auditadas": [
+    {
+      "archivo": "salidas/A_decidida.png",
+      "ancho_px": 1003,
+      "alto_px": 1440,
+      "dpi_x": 299.9994,
+      "dpi_y": 299.9994,
+      "modo": "RGBA",
+      "copia_grises": "evidencia/auditoria_grises/A_decidida_gris.png",
+      "niveles_gris_distintos": 256,
+      "ancho_fisico_mm": 84.92083650833969
+    },
+    {
+      "archivo": "salidas/A_antes_despues.png",
+      "ancho_px": 3300,
+      "alto_px": 1860,
+      "dpi_x": 299.9994,
+      "dpi_y": 299.9994,
+      "modo": "RGBA",
+      "copia_grises": "evidencia/auditoria_grises/A_antes_despues_gris.png",
+      "niveles_gris_distintos": 256
+    },
+    {
+      "archivo": "salidas/B_superficie.png",
+      "ancho_px": 3099,
+      "alto_px": 1868,
+      "dpi_x": 299.9994,
+      "dpi_y": 299.9994,
+      "modo": "RGBA",
+      "copia_grises": "evidencia/auditoria_grises/B_superficie_gris.png",
+      "niveles_gris_distintos": 256
+    },
+    {
+      "archivo": "salidas/B_vista_opuesta.png",
+      "ancho_px": 3099,
+      "alto_px": 1868,
+      "dpi_x": 299.9994,
+      "dpi_y": 299.9994,
+      "modo": "RGBA",
+      "copia_grises": "evidencia/auditoria_grises/B_vista_opuesta_gris.png",
+      "niveles_gris_distintos": 256
+    },
+    {
+      "archivo": "salidas/B_transformacion.png",
+      "ancho_px": 2588,
+      "alto_px": 1670,
+      "dpi_x": 299.9994,
+      "dpi_y": 299.9994,
+      "modo": "RGBA",
+      "copia_grises": "evidencia/auditoria_grises/B_transformacion_gris.png",
+      "niveles_gris_distintos": 256
+    },
+    {
+      "archivo": "salidas/B_luz_tarjeta.png",
+      "ancho_px": 3300,
+      "alto_px": 1380,
+      "dpi_x": 299.9994,
+      "dpi_y": 299.9994,
+      "modo": "RGBA",
+      "copia_grises": "evidencia/auditoria_grises/B_luz_tarjeta_gris.png",
+      "niveles_gris_distintos": 256
+    },
+    {
+      "archivo": "salidas/B_luz_opuesta.png",
+      "ancho_px": 3300,
+      "alto_px": 1380,
+      "dpi_x": 299.9994,
+      "dpi_y": 299.9994,
+      "modo": "RGBA",
+      "copia_grises": "evidencia/auditoria_grises/B_luz_opuesta_gris.png",
+      "niveles_gris_distintos": 256
+    },
+    {
+      "archivo": "salidas/C_cortes.png",
+      "ancho_px": 4800,
+      "alto_px": 2850,
+      "dpi_x": 299.9994,
+      "dpi_y": 299.9994,
+      "modo": "RGBA",
+      "copia_grises": "evidencia/auditoria_grises/C_cortes_gris.png",
+      "niveles_gris_distintos": 256
+    },
+    {
+      "archivo": "salidas/C_sintesis.png",
+      "ancho_px": 3300,
+      "alto_px": 1800,
+      "dpi_x": 299.9994,
+      "dpi_y": 299.9994,
+      "modo": "RGBA",
+      "copia_grises": "evidencia/auditoria_grises/C_sintesis_gris.png",
+      "niveles_gris_distintos": 256
+    },
+    {
+      "archivo": "evidencia/B_referencia_2D.png",
+      "ancho_px": 3071,
+      "alto_px": 1429,
+      "dpi_x": 299.9994,
+      "dpi_y": 299.9994,
+      "modo": "RGBA",
+      "copia_grises": "evidencia/auditoria_grises/B_referencia_2D_gris.png",
+      "niveles_gris_distintos": 256
+    },
+    {
+      "archivo": "evidencia/D_fija_vs_libre.png",
+      "ancho_px": 4345,
+      "alto_px": 1619,
+      "dpi_x": 299.9994,
+      "dpi_y": 299.9994,
+      "modo": "RGBA",
+      "copia_grises": "evidencia/auditoria_grises/D_fija_vs_libre_gris.png",
+      "niveles_gris_distintos": 256
+    }
+  ],
+  "errores": [],
+  "nota": "La copia en grises permite inspección visual; la cantidad de niveles de gris no demuestra por sí sola que toda codificación semántica sea distinguible. Revisar también etiquetas, símbolos y leyendas."
+}

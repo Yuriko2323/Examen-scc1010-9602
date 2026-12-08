@@ -1,0 +1,58 @@
+{
+  "regiones": 72,
+  "sin_dato": 0,
+  "iguales": {
+    "cortes": [
+      735.3,
+      2363.4,
+      3991.6,
+      5619.7,
+      7247.8,
+      8875.9,
+      10504.0
+    ],
+    "conteos": [
+      56,
+      4,
+      0,
+      5,
+      6,
+      1
+    ],
+    "regiones_en_C1": 56,
+    "regiones_no_sombreros_en_C1": 56,
+    "rango_no_sombreros": [
+      735.3,
+      2680.3
+    ]
+  },
+  "cuantiles": {
+    "cortes": [
+      735.3,
+      1071.8,
+      1248.9,
+      1516.2,
+      1937.6,
+      3228.6,
+      10504.0
+    ],
+    "conteos": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    "C6_rango": [
+      3228.6,
+      10504.0
+    ],
+    "C5_rango": [
+      1937.6,
+      3228.6
+    ],
+    "sombreros_min_region": 5970.0,
+    "abanicos_max_region": 2680.3
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "P": {
+    "x_indice_mes": 0,
+    "y_indice_categoria": 0,
+    "fecha": "2023-01",
+    "categoria": "Sombreros",
+    "ventas_simuladas_piezas_mes": 11110
+  },
+  "T": [
+    [
+      0.8660254037844387,
+      0.49999999999999994,
+      10.0
+    ],
+    [
+      -0.49999999999999994,
+      0.8660254037844387,
+      -5.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "esquina_00_transformada": [
+    10.0,
+    -5.0
+  ],
+  "esquina_opuesta_transformada": [
+    42.81088913245535,
+    -18.169872981077802
+  ],
+  "camara": {
+    "elevacion": 15,
+    "azimut": 135,
+    "proyeccion": "perspectiva"
+  },
+  "luz": {
+    "azimut_tarjeta": 135,
+    "azimut_opuesta": 315,
+    "altura": 30
+  },
+  "exageracion_vertical": 1.0,
+  "especular": 0.0,
+  "hundimiento_marcado_B4": {
+    "x_indice_mes": 19,
+    "y_indice_categoria": 0,
+    "fecha": "2024-08",
+    "categoria": "Sombreros",
+    "valor": 6644,
+    "vecino_anterior": 9358,
+    "vecino_siguiente": 9701,
+    "profundidad": 2714
+  }
+}

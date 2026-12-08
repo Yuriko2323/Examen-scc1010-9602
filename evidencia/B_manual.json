@@ -1,0 +1,11 @@
+
+{
+  "nota": "Resultados transcritos de las operaciones manuales de la Hoja 2. Valores redondeados a 6 decimales.",
+  "matriz_producto": [
+    [0.866025, 0.5, 10.0],
+    [-0.5, 0.866025, -5.0],
+    [0.0, 0.0, 1.0]
+  ],
+  "esquina_00": [10.0, -5.0],
+  "esquina_opuesta": [42.810889, -18.169873]
+}

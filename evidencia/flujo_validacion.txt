@@ -1,0 +1,7 @@
+PRUEBA DE QUE CUADRA (Sankey: lo que entra a cada nodo = lo que sale)
+archivo = municipios × meses: 612 = 612 -> OK
+total = válidos + faltantes: 612 = 612 -> OK
+válidos = dentro + fuera: 612 = 612 -> OK
+dentro = 2023 + 2024 + 2025: 36 = 36 -> OK
+celdas simuladas = dentro × 6 categorías: 216 = 216 -> OK
+Registros del archivo sin usar en mis figuras: 576 de 612 (94.12 %)
