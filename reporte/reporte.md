@@ -132,28 +132,44 @@ La llamada por defecto `plt.pcolormesh(Z)` en `salidas/A_por_defecto.png` export
 
 ---
 
-## Bitácora de decisiones
 
-*(Completa las horas reales y los hashes de `git log --format="%h %ad %s" --date=format:%H:%M`. No inventes horas ni hashes.)*
+## Bitácora de decisiones
 
 | Hora | Parte | Decisión | Alternativa descartada | Por qué | Commit |
 | --- | --- | --- | --- | --- | --- |
-| [HH:MM] | Arranque | Fijar tarjeta 3, recorte Bécal 2023–2025 e inventario en `evidencia/inventario.txt` | Usar datos sin inventariar o modificar `dataset_becal.csv` | Conservar intacta la fuente base y medir rangos y faltantes | [hash] |
-| [HH:MM] | A | Sustituir `jet` por `viridis` y fijar `85 × 122 mm` con letra `8.00 pt` | Aplicar `jet` literalmente como indica la tarjeta 3 | Cumplir verificaciones 1, 2 y 6 (uniformidad perceptual y legibilidad) | [hash] |
-| [HH:MM] | A | Aplicar escala logarítmica (`LogNorm`) y columna de medias a la derecha | Escala lineal por defecto | En lineal 5 de 6 filas quedan en el mismo tono morado oscuro | [hash] |
-| [HH:MM] | B | Usar superficie escalonada sin interpolar y comparar `azim=135°` vs. `315°` | `plot_surface` interpolada y una sola vista 3D | Evitar promedios de color falsos y detectar qué oculta Sombreros | [hash] |
-| [HH:MM] | B | Aplicar `T = T_tras(+10,−5)·T_P·R(−30°)·T_−P` y relieve en planta con `especular=0` | Brillo especular activo o luz solo sobre malla 3D | Localizar con coordenadas el hueco `x=19, y=0` sin reflejos blancos | [hash] |
-| [HH:MM] | C | Agrupar en `72` regiones (`categoría × trimestre`) y construir Sankey desde `612` filas | Bloques de `4 × 4` y Sankey solo sobre `216` filas simuladas | No mezclar categorías y evidenciar el `94.12 %` del archivo no usado | [hash] |
-| [HH:MM] | D | Crear tween con escala fija `A+B` y retardos GIF medidos de `70/60/70 ms` (`67` cuadros, `15 fps`) | Escala libre por cuadro y retardos fijos de `70 ms` | Evitar falsa estabilidad cromática y mantener la duración medida dentro del límite | [hash] |
-| [HH:MM] | D/E | Elegir `D_final.mp4` como suplementario y dejar `D_final.gif` en README | Entregar solo GIF de mayor tamaño | MP4 conserva `3,752` colores en `1.15 MB` y su exportación fue aproximadamente `8.1×` más rápida en la medición registrada | [hash] |
+| 10:20 | Arranque | Fijar tarjeta 3, recorte Bécal 2023–2025 e inventario en `evidencia/inventario.txt` | Usar datos sin inventariar o modificar `dataset_becal.csv` | Conservar intacta la fuente base y medir rangos y faltantes | [hash] |
+| 10:20 | A | Sustituir `jet` por `viridis` y fijar `85 × 122 mm` con letra `8.00 pt` | Aplicar `jet` literalmente como indica la tarjeta 3 | Cumplir verificaciones 1, 2 y 6 (uniformidad perceptual y legibilidad) | [hash] |
+| 10:20 | A | Aplicar escala logarítmica (`LogNorm`) y columna de medias a la derecha | Escala lineal por defecto | En lineal 5 de 6 filas quedan en el mismo tono morado oscuro | [hash] |
+| 10:20 | B | Usar superficie escalonada sin interpolar y comparar `azim=135°` vs. `315°` | `plot_surface` interpolada y una sola vista 3D | Evitar promedios de color falsos y detectar qué oculta Sombreros | [hash] |
+| 10:20 | B | Aplicar `T = T_tras(+10,−5)·T_P·R(−30°)·T_−P` y relieve en planta con `especular=0` | Brillo especular activo o luz solo sobre malla 3D | Localizar con coordenadas el hueco `x=19, y=0` sin reflejos blancos | [hash] |
+| 10:20 | C | Agrupar en `72` regiones (`categoría × trimestre`) y construir Sankey desde `612` filas | Bloques de `4 × 4` y Sankey solo sobre `216` filas simuladas | No mezclar categorías y evidenciar el `94.12 %` del archivo no usado | [hash] |
+| 10:20 | D | Crear tween con escala fija `A+B` y retardos GIF medidos de `70/60/70 ms` (`67` cuadros, `15 fps`) | Escala libre por cuadro y retardos fijos de `70 ms` | Evitar falsa estabilidad cromática y mantener la duración medida dentro del límite | [hash] |
+| 10:20 | D/E | Elegir `D_final.mp4` como suplementario y dejar `D_final.gif` en README | Entregar solo GIF de mayor tamaño | MP4 conserva `3,752` colores en `1.15 MB` y su exportación fue aproximadamente `8.1×` más rápida en la medición registrada | a597750 |
 
 ---
 
 ## Reproducibilidad
 
-*(Sustituye este bloque por las últimas 10 líneas reales de salida después de ejecutar `python reproducir.py` en la versión definitiva. No conserves una salida antigua si la nueva corrida produce resultados distintos.)*
+>] Ejecutando src/validar_salidas.py
+AUDITORÍA DE FIGURAS
+salidas/A_decidida.png: 1003×1440 px; 300.0×300.0 dpi; grises distintos=256
+salidas/A_antes_despues.png: 3300×1860 px; 300.0×300.0 dpi; grises distintos=256
+salidas/B_superficie.png: 3099×1868 px; 300.0×300.0 dpi; grises distintos=256
+salidas/B_vista_opuesta.png: 3099×1868 px; 300.0×300.0 dpi; grises distintos=256
+salidas/B_transformacion.png: 2588×1670 px; 300.0×300.0 dpi; grises distintos=256
+salidas/B_luz_tarjeta.png: 3300×1380 px; 300.0×300.0 dpi; grises distintos=256
+salidas/B_luz_opuesta.png: 3300×1380 px; 300.0×300.0 dpi; grises distintos=256
+salidas/C_cortes.png: 4800×2850 px; 300.0×300.0 dpi; grises distintos=256
+salidas/C_sintesis.png: 3300×1800 px; 300.0×300.0 dpi; grises distintos=256
+evidencia/B_referencia_2D.png: 3071×1429 px; 300.0×300.0 dpi; grises distintos=256
+evidencia/D_fija_vs_libre.png: 4345×1619 px; 300.0×300.0 dpi; grises distintos=256
+OK: todas las figuras raster finales cumplen 300 dpi y A_decidida mide 85 mm.
+Copias en escala de grises guardadas en evidencia/auditoria_grises/.
 
-    [Pegar aquí las últimas 10 líneas reales de la ejecución definitiva de python reproducir.py]
+========================================================================
+REPRODUCCIÓN COMPLETA: datos, inventario, partes A–D y mediciones.
+Entorno utilizado: .venv
+========================================================================
 
 ## Declaración de autoría
 
